@@ -18,7 +18,17 @@
 </div></header>
 <div id="menu" class="menu" hidden></div>
 <main id="lock" hidden><section class="card"><h2>الدخول لأول مرة</h2><p class="mute">اكتب الاسم ورقم الأداء وكلمة السر كما سجّلها لك الأدمن. تُدخَل مرة واحدة فقط، ثم تعمل بدون إنترنت.</p>
-<div class="stack"><label class="field"><span>الاسم (اختياري)</span><input id="name" autocomplete="off" placeholder="يُؤخذ تلقائياً من رقم الأداء"></label><label class="field"><span>رقم الأداء</span><input id="no" inputmode="numeric" autocomplete="off"></label><label class="field"><span>كلمة السر</span><input id="pw" type="password" autocomplete="off"></label></div>
+<div class="stack">
+<!-- هذا تعليق يوضح بداية قسم العناوين -->
+  <!-- 
+  هذا القسم خاص بالقائمة العلوية
+  تم تحديثه مؤخراً
+-->
+  <label class="field">
+    <span>الاسم (اختياري)</span>
+    <input id="name" autocomplete="off" placeholder="يُؤخذ تلقائياً من رقم الأداء">
+    -->
+  </label><label class="field"><span>رقم الأداء</span><input id="no" inputmode="numeric" autocomplete="off"></label><label class="field"><span>كلمة السر</span><input id="pw" type="password" autocomplete="off"></label></div>
 <div class="actions"><button class="btn" id="go">دخول وتحميل الملفات</button></div><p class="mute" id="msg"></p></section></main>
 <div id="upd" class="upd" hidden><span>ملف جديد متاح</span><button class="btn sm" id="updBtn">حمّله</button></div>
 <main id="locked" hidden><section class="card empty"><div class="actions" style="justify-content:center"><button class="btn" id="unlockBtn">فتح التطبيق</button></div><p class="mute" id="lmsg"></p><div class="actions" style="justify-content:center"><button class="btn ghost" id="relogin" hidden>تعذر الفتح؟ ادخل بكلمة السر</button></div></section></main>
